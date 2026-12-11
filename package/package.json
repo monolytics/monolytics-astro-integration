@@ -1,0 +1,38 @@
+{
+  "name": "@monolytics/astro",
+  "version": "0.1.0",
+  "description": "Monolytics session replay and surveys for Astro sites",
+  "keywords": [
+    "astro-integration",
+    "withastro",
+    "analytics",
+    "session-replay",
+    "surveys",
+    "monolytics"
+  ],
+  "homepage": "https://monolytics.app/integrations/astro/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monolytics/monolytics-astro-integration.git",
+    "directory": "package"
+  },
+  "bugs": {
+    "url": "https://github.com/monolytics/monolytics-astro-integration/issues"
+  },
+  "license": "MIT",
+  "author": "Monolytics <support@monolytics.app>",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "astro": ">=4.0.0"
+  }
+}
